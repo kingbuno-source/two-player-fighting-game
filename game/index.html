@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rooftop Rumble — a two-player fighting game</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="start-overlay">
+    <h1>ROOFTOP RUMBLE</h1>
+    <p class="tag">Two fighters. One rooftop. Best of three rounds.</p>
+    <div class="fighters">
+      <div class="card kola"><span class="swatch"></span><strong>KOLA</strong><em>the crimson brawler</em></div>
+      <div class="vs">VS</div>
+      <div class="card zara"><span class="swatch"></span><strong>ZARA</strong><em>the teal striker</em></div>
+    </div>
+    <table class="controls">
+      <tr><th></th><th>KOLA (player 1)</th><th>ZARA (player 2)</th></tr>
+      <tr><td>Move</td><td>A / D</td><td>← / →</td></tr>
+      <tr><td>Jump</td><td>W</td><td>↑</td></tr>
+      <tr><td>Block</td><td>S (hold)</td><td>↓ (hold)</td></tr>
+      <tr><td>Jab</td><td>F</td><td>,</td></tr>
+      <tr><td>Heavy</td><td>G</td><td>.</td></tr>
+    </table>
+    <button id="start-btn" type="button">START THE FIGHT</button>
+    <p class="note">Keyboard or the buttons below work. First to win 2 rounds takes the rooftop.</p>
+  </div>
+  <div id="pad">
+    <button type="button" data-act="p1jab">KOLA jab <kbd>F</kbd></button>
+    <button type="button" data-act="p1heavy">KOLA heavy <kbd>G</kbd></button>
+    <button type="button" data-act="p2jab">ZARA jab <kbd>,</kbd></button>
+    <button type="button" data-act="p2heavy">ZARA heavy <kbd>.</kbd></button>
+  </div>
+  <p id="hint">P1: A/D move · W jump · S block · F jab · G heavy &nbsp;|&nbsp; P2: ←/→ move · ↑ jump · ↓ block · , jab · . heavy &nbsp;|&nbsp; Enter starts, R restarts</p>
+</div>
+<script src="stage.js"></script>
+<script src="audio.js"></script>
+<script src="input.js"></script>
+<script src="fighter.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
