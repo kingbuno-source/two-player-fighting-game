@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b0b14; color: #f2ead8; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#wrap { max-width: 1280px; margin: 0 auto; padding: 12px; position: relative; }
+#game { display: block; width: 100%; height: auto; background: #101024; border: 2px solid #2c2c44; border-radius: 8px; }
+#start-overlay {
+  position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%);
+  width: min(680px, 92%); padding: 26px 30px; text-align: center;
+  background: rgba(12, 12, 26, 0.93); border: 2px solid #e8b23a; border-radius: 12px;
+}
+#start-overlay h1 { margin: 0 0 4px; font-size: 44px; letter-spacing: 4px; color: #e8b23a; }
+#start-overlay .tag { margin: 0 0 16px; color: #c9c2ae; }
+.fighters { display: flex; align-items: center; justify-content: center; gap: 18px; margin-bottom: 14px; }
+.card { border: 2px solid #444; border-radius: 8px; padding: 10px 18px; min-width: 170px; }
+.card .swatch { display: block; width: 46px; height: 46px; margin: 0 auto 6px; border-radius: 50%; }
+.card.kola { border-color: #d93838; }
+.card.kola .swatch { background: radial-gradient(circle at 35% 35%, #ff7a5c, #c81e2b 70%); }
+.card.zara { border-color: #17b8a6; }
+.card.zara .swatch { background: radial-gradient(circle at 35% 35%, #5ff2dd, #0a8f80 70%); }
+.card strong { display: block; font-size: 20px; letter-spacing: 2px; }
+.card em { display: block; font-style: normal; color: #c9c2ae; font-size: 13px; }
+.vs { font-size: 26px; font-weight: bold; color: #e8b23a; }
+table.controls { margin: 0 auto 16px; border-collapse: collapse; font-size: 14px; }
+table.controls th, table.controls td { padding: 3px 12px; text-align: left; }
+table.controls th { color: #e8b23a; }
+#start-btn {
+  font-size: 20px; font-weight: bold; letter-spacing: 2px; color: #14101a;
+  background: #e8b23a; border: 0; border-radius: 8px; padding: 12px 28px; cursor: pointer;
+}
+#start-btn:hover { background: #f5c65c; }
+.note { color: #c9c2ae; font-size: 13px; margin: 12px 0 0; }
+#pad { display: flex; gap: 10px; justify-content: center; margin-top: 12px; flex-wrap: wrap; }
+#pad button {
+  font-size: 15px; font-weight: bold; color: #f2ead8; background: #23233a;
+  border: 2px solid #3a3a58; border-radius: 8px; padding: 10px 16px; cursor: pointer;
+}
+#pad button:active { background: #3a3a58; }
+#pad button kbd { background: #14101a; border: 1px solid #555; border-radius: 4px; padding: 1px 6px; margin-left: 4px; }
+#hint { text-align: center; color: #8f887a; font-size: 13px; margin: 10px 0 0; }
+.hidden { display: none !important; }
